@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Atendente Virtual</title>
+</head>
+
+<body>
+<div class="chat-wrapper">
+  <iframe 
+    src="https://app.gptmaker.ai/widget/3F52019D59E313369DB3FA2DFA65419D/iframe" 
+    class="chat-iframe"
+    allow="microphone;" 
+    frameborder="0">
+  </iframe>
+</div>
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #202124; 
+  }
+
+ 
+  .chat-wrapper {
+    background-color: #202124; 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+    box-sizing: border-box;
+  }
+
+ 
+  .chat-iframe {
+    width: 100%;
+    max-width: 480px; 
+    height: 80vh; 
+    min-height: 650px;
+    border-radius: 16px; 
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4); 
+    background-color: #ffffff;
+  }
+
+  
+  @media (max-width: 600px) {
+    .chat-wrapper {
+      padding: 0;
+    }
+    .chat-iframe {
+      max-width: 100%;
+      height: 100vh; 
+      border-radius: 0;
+    }
+  }
+</style>
+</body>
+
+</html>
